@@ -50,8 +50,7 @@ The adjusted RBsig estimates are unstable because RBsig and proliferation are ne
 - Every patient received palbociclib. The results describe prognosis in treated patients. They do not show who benefits from the drug.
 - The PALOMA-3 signature was scored with equal weights because the original weights were not available to me. This is not a full test of that model.
 - Two other signatures (IRPS and a 33-gene NeoPalAna signature) were left out before testing because gene lists or gene directions were incomplete.
-- The QC cutoff
-  was chosen from this dataset and should not be reused elsewhere without checking.
+- The QC cutoff was chosen from this dataset and should not be reused elsewhere without checking.
 
 ## Reproduce
 
