@@ -67,7 +67,7 @@ Needs R with the `survival` package. The script downloads the expression file if
 
 ## Author and licence
 
-Soliman Attia Soliman Morsi, M.Sc. candidate in Genetics and Molecular Biology, Benha University. Code: MIT licence. The files in `data/` come
+Soliman Attia Soliman Morsi, M.Sc. candidate in Genetics and Molecular Biology, Benha University. Code: MIT licence. The files in `data/` come from Park et al. 2023; cite that paper if you use them.
 
 
 Code and text were drafted with an AI assistant (Claude). I ran the analysis and checked the results.
