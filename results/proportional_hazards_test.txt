@@ -1,0 +1,5 @@
+           chisq df    p
+prolif      0.48  1 0.49
+later_line  1.67  1 0.20
+ffpe        0.53  1 0.47
+GLOBAL      3.72  3 0.29

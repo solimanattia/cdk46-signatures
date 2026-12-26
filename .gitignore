@@ -1,0 +1,6 @@
+metadata/
+.RData
+.Rhistory
+audit_report.txt
+run.log
+data/*.gz
